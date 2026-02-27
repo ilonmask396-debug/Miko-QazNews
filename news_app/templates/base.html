@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}{% endblock %}</title>
-    <link rel="stylesheet" href="{% static './css/style.css/' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
     <header class="header">
@@ -13,7 +13,7 @@
         <div class="mobile-header">
             <div class="container">
                 <a href="{% url 'home_page' %}" class="mobile-logo">
-                    <img src="{% static './img/QAZNEWS.svg'%}" alt="QAZNEWS">
+                    <img src="{% static 'img/QAZNEWS.svg'%}" alt="QAZNEWS">
                 </a>
                 <button class="burger-menu" id="burgerMenu" aria-label="Menu">
                     <span></span>
@@ -41,28 +41,28 @@
             </div>
             <div class="mobile-nav-section">
                 <a href="{% url 'search_page' %}" class="mobile-search-btn">
-                    <img src="{% static './img/пойск.svg'%}" alt="search">
+                    <img src="{% static 'img/пойск.svg'%}" alt="search">
                     <span>Search</span>
                 </a>
             </div>
             <div class="mobile-nav-section mobile-contact">
                 <a href="{% url 'admin:index' %}">
-                    <img src="{% static './img/login.svg'%}" alt="login">
+                    <img src="{% static 'img/login.svg'%}" alt="login">
                     <span>Login</span>
                 </a>
                 <a href="tel:+77058307778">
-                    <img src="{% static './img/Tel.svg'%}" alt="phone">
+                    <img src="{% static 'img/Tel.svg'%}" alt="phone">
                     <span>+7 705 830 77 78</span>
                 </a>
                 <div class="mobile-social">
                     <a href="">
-                        <img src="{% static './img/aaa.svg'%}" alt="social">
+                        <img src="{% static 'img/aaa.svg'%}" alt="social">
                     </a>
                     <a href="">
-                        <img src="{% static './img/telegram.svg'%}" alt="telegram">
+                        <img src="{% static 'img/telegram.svg'%}" alt="telegram">
                     </a>
                     <a href="">
-                        <img src="{% static './img/instagram.svg'%}" alt="instagram">
+                        <img src="{% static 'img/instagram.svg'%}" alt="instagram">
                     </a>
                 </div>
             </div>
@@ -80,13 +80,13 @@
                     </nav>
                     <nav class="social-nav">
                         <a href="">
-                            <img src="{% static './img/aaa.svg'%}" alt="the ">
+                            <img src="{% static 'img/aaa.svg'%}" alt="the ">
                         </a>
                         <a href="">
-                            <img src="{% static './img/telegram.svg'%}" alt="telegram">
+                            <img src="{% static 'img/telegram.svg'%}" alt="telegram">
                         </a>
                         <a href="">
-                            <img src="{% static './img/instagram.svg'%}" alt="instagram">
+                            <img src="{% static 'img/instagram.svg'%}" alt="instagram">
                         </a>
                     </nav>
                 </div>
@@ -95,14 +95,14 @@
                 <div class="secondary-header">
                     <div class="container-fluid">
                         <a href="{% url 'admin:index' %}">
-                            <img src="{% static './img/login.svg'%}" alt="logo">
+                            <img src="{% static 'img/login.svg'%}" alt="logo">
                              <span>Login</span>
                         </a>
                         <a href="{% url 'home_page' %}" class="logo">
-                            <img src="{% static './img/QAZNEWS.svg'%}" alt="">
+                            <img src="{% static 'img/QAZNEWS.svg'%}" alt="">
                         </a>
                         <a href="tel:+77058307778">
-                            <img src="{% static './img/Tel.svg'%}" alt="phone">
+                            <img src="{% static 'img/Tel.svg'%}" alt="phone">
                             <span>+7 705 830 77 78</span>
                         </a>
                     </div>
@@ -118,7 +118,7 @@
                             {% endfor %}
                         </nav>
                         <a href="{% url 'search_page' %}" class="search-link">
-                            <img src="{% static './img/пойск.svg'%}" alt="search">
+                            <img src="{% static 'img/пойск.svg'%}" alt="search">
                             <span>Search</span>
                         </a>
                     </div>
@@ -134,7 +134,7 @@
     <footer class="footer">
         <div class="container">
             <a href="{% url 'home_page' %}">
-                <img src="{% static './img/QAZNEWS2.svg'%}" alt="logo">
+                <img src="{% static 'img/QAZNEWS2.svg'%}" alt="logo">
             </a>
             <p>&copy; TOO Qaznews 2026, All rights reserved.</p>
         </div>
